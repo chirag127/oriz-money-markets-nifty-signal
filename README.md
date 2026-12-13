@@ -59,7 +59,7 @@ flowchart LR
 - **Scraper:** Python 3.11+, [`httpx`](https://www.python-httpx.org/) (keyless sources
   with per-indicator failover), [`g4f`](https://github.com/xtekky/gpt4free) (commentary),
   [`ddgs`](https://pypi.org/project/ddgs/) (search); optional `playwright`; `pytest`.
-- **Web (`web/`):** [Astro 6](https://astro.build/) static shell + one
+- **Web (`site/`):** [Astro 6](https://astro.build/) static shell + one
   [Preact](https://preactjs.com/) island, [TanStack Table + Virtual](https://tanstack.com/)
   for the virtualized screener grid.
 - **CI/CD:** GitHub Actions — `ci.yml` (pytest + web build), `scrape.yml` (daily cron).
@@ -77,7 +77,7 @@ oriz-nifty-signal/
 │  ├─ llm/                   #   g4f commentary / sentiment / summary
 │  ├─ notify/channels.py      #   Telegram + ntfy
 │  └─ models.py util.py
-├─ web/                       # Astro + Preact screener site (nifty.oriz.in)
+├─ site/                      # Astro + Preact screener site (nifty.oriz.in)
 │  ├─ src/pages/             #   index · screener · methodology
 │  ├─ src/components/         #   Screener, FilterBuilder, FundamentalSliders, Compare, HeatBar
 │  └─ src/lib/               #   scoring.ts · screener.ts

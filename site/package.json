@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
-    "@chirag127/oriz-design": "file:../../oriz-kit/packages/oriz-design",
-    "@chirag127/oriz-shell": "file:../../oriz-kit/packages/oriz-shell",
+    "@chirag127/oriz-design": "file:../../../../kit/packages/oriz-design",
+    "@chirag127/oriz-shell": "file:../../../../kit/packages/oriz-shell",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-table": "^8.21.3",
     "@tanstack/react-virtual": "^3.14.9",
@@ -34,6 +34,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "typescript": "^5.7.0",
+    "vite": "^8.4.2",
     "vitest": "^2.0.0"
   }
 }
