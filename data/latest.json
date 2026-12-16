@@ -1,16 +1,16 @@
 {
   "verdict": "HOLD-SIP-ONLY",
-  "verdict_score": 41.3,
+  "verdict_score": 40.8,
   "rationale": "Fully valued — SIP only, hold lumpsum for a better entry.",
-  "ts": "2026-12-15T03:08:24+00:00",
+  "ts": "2026-12-16T02:46:58+00:00",
   "indicators": [
     {
       "key": "nifty500_pe",
       "label": "Nifty 500 PE (breadth)",
-      "value": 22.63,
+      "value": 22.61,
       "unit": "x",
       "zone": "fair",
-      "score": 61.7,
+      "score": 61.9,
       "detail": "vs 23.48 5-yr median",
       "source": "IndexPE",
       "as_of": "December 2026"
@@ -29,13 +29,13 @@
     {
       "key": "mmi",
       "label": "Market Mood (MMI)",
-      "value": 53.41,
+      "value": 55.01,
       "unit": "",
       "zone": "Greed",
-      "score": 46.6,
+      "score": 45.0,
       "detail": "contrarian: fear = buy, greed = caution",
       "source": "Tickertape MMI",
-      "as_of": "2026-12-14T14:20:01.531Z"
+      "as_of": "2026-12-15T14:20:00.708Z"
     },
     {
       "key": "midcap_pe",
@@ -51,7 +51,7 @@
     {
       "key": "smallcap_pe",
       "label": "Nifty Smallcap 100 PE",
-      "value": 35.35,
+      "value": 35.33,
       "unit": "x",
       "zone": "frothy",
       "score": null,
@@ -62,28 +62,28 @@
     {
       "key": "news_sentiment",
       "label": "News sentiment",
-      "value": 66.0,
+      "value": 65.0,
       "unit": "",
       "zone": "neutral",
       "score": 50.0,
-      "detail": "Nifty consolidating near fair valuation; await breakout or dip before adding exposure.",
+      "detail": "Nifty at 21.1x PE, near long-term median, suggests fair valuation; no clear timing edge.",
       "source": "kilo/ddgs",
       "as_of": ""
     }
   ],
-  "summary": "With buy-attractiveness at 41/100, Buffett indicator overvalued, smallcaps frothy and mood greedy despite fair Nifty 500 PE, stick to SIP-only and defer lumpsum.",
+  "summary": "Verdict HOLD-SIP-ONLY: continue regular SIPs and defer lumpsum, given stretched valuations, frothy smallcaps, greedy mood, and low 41/100 buy-attractiveness.",
   "lowest_pe": [
     {
       "symbol": "PFC",
       "pe": 4.02
     },
     {
-      "symbol": "HINDPETRO",
-      "pe": 4.6
+      "symbol": "RECLTD",
+      "pe": 4.59
     },
     {
-      "symbol": "RECLTD",
-      "pe": 4.61
+      "symbol": "HINDPETRO",
+      "pe": 4.65
     },
     {
       "symbol": "IOC",
@@ -95,63 +95,63 @@
     },
     {
       "symbol": "CHENNPETRO",
-      "pe": 5.4
+      "pe": 5.49
     },
     {
       "symbol": "LICHSGFIN",
-      "pe": 5.58
-    },
-    {
-      "symbol": "GICRE",
-      "pe": 6.01
+      "pe": 5.55
     },
     {
       "symbol": "CANBK",
-      "pe": 6.04
+      "pe": 5.97
+    },
+    {
+      "symbol": "GICRE",
+      "pe": 6.08
     },
     {
       "symbol": "ONGC",
-      "pe": 6.63
+      "pe": 6.57
     },
     {
       "symbol": "J&KBANK",
-      "pe": 6.64
+      "pe": 6.65
     },
     {
       "symbol": "CENTRALBK",
-      "pe": 6.94
+      "pe": 6.89
     },
     {
       "symbol": "CHAMBLFERT",
-      "pe": 7.08
-    },
-    {
-      "symbol": "BANKINDIA",
-      "pe": 7.37
-    },
-    {
-      "symbol": "HUDCO",
-      "pe": 7.46
-    },
-    {
-      "symbol": "BANKBARODA",
-      "pe": 7.67
+      "pe": 7.12
     },
     {
       "symbol": "GESHIP",
-      "pe": 7.68
+      "pe": 7.27
+    },
+    {
+      "symbol": "BANKINDIA",
+      "pe": 7.43
+    },
+    {
+      "symbol": "HUDCO",
+      "pe": 7.62
     },
     {
       "symbol": "COALINDIA",
-      "pe": 7.69
+      "pe": 7.63
+    },
+    {
+      "symbol": "BANKBARODA",
+      "pe": 7.72
     },
     {
       "symbol": "NMDC",
-      "pe": 7.81
+      "pe": 7.79
     },
     {
       "symbol": "UNIONBANK",
-      "pe": 7.96
+      "pe": 8.08
     }
   ],
   "errors": [
