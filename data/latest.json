@@ -1,16 +1,16 @@
 {
   "verdict": "HOLD-SIP-ONLY",
-  "verdict_score": 40.8,
+  "verdict_score": 40.6,
   "rationale": "Fully valued — SIP only, hold lumpsum for a better entry.",
-  "ts": "2026-12-16T02:46:58+00:00",
+  "ts": "2026-12-16T17:46:17+00:00",
   "indicators": [
     {
       "key": "nifty500_pe",
       "label": "Nifty 500 PE (breadth)",
-      "value": 22.61,
+      "value": 22.42,
       "unit": "x",
       "zone": "fair",
-      "score": 61.9,
+      "score": 63.4,
       "detail": "vs 23.48 5-yr median",
       "source": "IndexPE",
       "as_of": "December 2026"
@@ -29,18 +29,18 @@
     {
       "key": "mmi",
       "label": "Market Mood (MMI)",
-      "value": 55.01,
+      "value": 56.87,
       "unit": "",
       "zone": "Greed",
-      "score": 45.0,
+      "score": 43.1,
       "detail": "contrarian: fear = buy, greed = caution",
       "source": "Tickertape MMI",
-      "as_of": "2026-12-15T14:20:00.708Z"
+      "as_of": "2026-12-16T14:20:02.574Z"
     },
     {
       "key": "midcap_pe",
       "label": "Nifty Midcap 100 PE",
-      "value": 28.0,
+      "value": 27.78,
       "unit": "x",
       "zone": "fair",
       "score": null,
@@ -51,107 +51,107 @@
     {
       "key": "smallcap_pe",
       "label": "Nifty Smallcap 100 PE",
-      "value": 35.33,
+      "value": 35.04,
       "unit": "x",
       "zone": "frothy",
       "score": null,
-      "detail": "vs 29.07 5-yr median",
+      "detail": "vs 29.08 5-yr median",
       "source": "IndexPE",
       "as_of": "December 2026"
     },
     {
       "key": "news_sentiment",
       "label": "News sentiment",
-      "value": 65.0,
+      "value": 60.0,
       "unit": "",
       "zone": "neutral",
       "score": 50.0,
-      "detail": "Nifty at 21.1x PE, near long-term median, suggests fair valuation; no clear timing edge.",
+      "detail": "Nifty trades near fair value; earnings traction will determine the next directional move.",
       "source": "kilo/ddgs",
       "as_of": ""
     }
   ],
-  "summary": "Verdict HOLD-SIP-ONLY: continue regular SIPs and defer lumpsum, given stretched valuations, frothy smallcaps, greedy mood, and low 41/100 buy-attractiveness.",
+  "summary": "With valuations elevated and sentiment greedy, long-term Indian equity investors should remain SIP-only and avoid lump-sum deployment now.",
   "lowest_pe": [
     {
       "symbol": "PFC",
-      "pe": 4.02
+      "pe": 3.99
     },
     {
       "symbol": "RECLTD",
-      "pe": 4.59
+      "pe": 4.55
     },
     {
       "symbol": "HINDPETRO",
-      "pe": 4.65
+      "pe": 4.6
     },
     {
       "symbol": "IOC",
-      "pe": 4.9
+      "pe": 4.79
     },
     {
       "symbol": "BPCL",
-      "pe": 4.99
+      "pe": 4.93
     },
     {
       "symbol": "CHENNPETRO",
-      "pe": 5.49
+      "pe": 5.42
     },
     {
       "symbol": "LICHSGFIN",
-      "pe": 5.55
+      "pe": 5.51
     },
     {
       "symbol": "CANBK",
-      "pe": 5.97
+      "pe": 5.8
     },
     {
       "symbol": "GICRE",
-      "pe": 6.08
+      "pe": 5.99
     },
     {
       "symbol": "ONGC",
-      "pe": 6.57
-    },
-    {
-      "symbol": "J&KBANK",
-      "pe": 6.65
+      "pe": 6.47
     },
     {
       "symbol": "CENTRALBK",
-      "pe": 6.89
+      "pe": 6.64
     },
     {
-      "symbol": "CHAMBLFERT",
-      "pe": 7.12
-    },
-    {
-      "symbol": "GESHIP",
-      "pe": 7.27
+      "symbol": "J&KBANK",
+      "pe": 6.87
     },
     {
       "symbol": "BANKINDIA",
-      "pe": 7.43
+      "pe": 6.95
     },
     {
-      "symbol": "HUDCO",
-      "pe": 7.62
+      "symbol": "CHAMBLFERT",
+      "pe": 7.02
     },
     {
-      "symbol": "COALINDIA",
-      "pe": 7.63
+      "symbol": "GESHIP",
+      "pe": 7.23
     },
     {
       "symbol": "BANKBARODA",
-      "pe": 7.72
+      "pe": 7.48
     },
     {
-      "symbol": "NMDC",
-      "pe": 7.79
+      "symbol": "HUDCO",
+      "pe": 7.48
+    },
+    {
+      "symbol": "COALINDIA",
+      "pe": 7.58
+    },
+    {
+      "symbol": "SCI",
+      "pe": 7.59
     },
     {
       "symbol": "UNIONBANK",
-      "pe": 8.08
+      "pe": 7.69
     }
   ],
   "errors": [
